@@ -1,0 +1,6 @@
+{
+  "name": "GlowCare Aesthetics Portal",
+  "description": "GlowCare luxury beauty studio with MySQL-backed authentication, sessions, appointments, checkout, and skin progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
